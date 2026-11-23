@@ -4,15 +4,15 @@ Asset: BTCUSDT | Window: 14 days | Mode: v1-only
 
 # Zuvarik AI — Backtest Report (BTCUSDT — engine v1)
 
-Generated: 2026-11-16T14:20:25.467391+00:00
+Generated: 2026-11-23T16:53:57.626150+00:00
 
-Total signals logged: 20152 (BUY/SELL: 9225)
+Total signals logged: 20152 (BUY/SELL: 10635)
 
 | Horizon | Accuracy | Correct | Wrong | Not yet resolvable |
 |---|---|---|---|---|
-| 1h | 48.4% | 4449 | 4748 | 28 |
-| 4h | 52.3% | 4768 | 4355 | 102 |
-| 24h | 59.7% | 5090 | 3430 | 705 |
+| 1h | 48.7% | 5150 | 5433 | 52 |
+| 4h | 51.1% | 5351 | 5126 | 158 |
+| 24h | 60.4% | 5882 | 3853 | 900 |
 
 # Zuvarik AI — Backtest Report (BTCUSDT — engine v2-confirmed)
 
